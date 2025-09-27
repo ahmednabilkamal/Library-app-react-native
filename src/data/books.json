@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "status": "unread",
+    "notes": "",
+    "version": 1
+  },
+  {
+    "id": "2",
+    "title": "1984",
+    "author": "George Orwell",
+    "status": "reading",
+    "notes": "A classic dystopian novel.",
+    "version": 1
+  },
+  {
+    "id": "3",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "status": "done",
+    "notes": "Finished last month. Enjoyed it.",
+    "version": 1
+  },
+  {
+    "id": "4",
+    "title": "In Search of Lost Time by Marcel Proust",
+    "author": "Jane Austen",
+    "status": "done",
+    "notes": "In my plan",
+    "version": 1
+  }
+]
